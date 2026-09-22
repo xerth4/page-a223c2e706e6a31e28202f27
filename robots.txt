@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pn1m2i.cn/sitemap.xml

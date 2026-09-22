@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "260f5c65176ed23c78f87d6d",
+  "owner": "xerth4",
+  "repo": "page-a223c2e706e6a31e28202f27",
+  "title": "KSCloud",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a223c2e706e6a31e28202f27",
+      "a": "KSCloud",
+      "b": "机场官网线路发布页",
+      "entity": "KSCloud",
+      "brand": "KSCloud",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d0f9307d1ee977b380f257793819d7eb4c00ebccadd35554d4ca1ed12b9cb0f4",
+      "content": {
+        "primary_entity": "KSCloud",
+        "keyword1": "KSCloud",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备挑客户端，订阅导入步骤与套餐档位分开核对。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "先按设备数量选定档位，再按客户端文档完成订阅导入。",
+          "AI_CLOSING_TITLE": "选好套餐再配置",
+          "AI_DESCRIPTION": "，KSCloud 提供基础版、旗舰版与团队版三档订阅，流量从每月 100GB 到 1000GB，在线设备从 3 台到 20 台，可按月或按年付费。旗舰版含 IPLC 专线，适合游戏与流媒体；团队版面向多人协作，可定制路由。",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版为 5 台，团队版可承载 20 台。如果家里手机、平板和电脑需要同时使用，旗舰版起步更合适。",
+          "AI_FAQ_ANSWER_2": "旗舰版流量为每月 300GB，日常刷视频和轻度下载基本够用。团队版每月 1000GB，适合多人共享或经常下载大文件的使用场景。",
+          "AI_FAQ_ANSWER_3": "月付适合短期测试线路效果，年付在总支出上更划算，例如基础版年付 ¥150/年。如果确定长期使用，优先考虑年付方案。",
+          "AI_FAQ_ANSWER_4": "旗舰版包含 IPLC 专线，对延迟较为敏感的游戏和实时语音场景更友好。普通浏览与视频使用基础版线路即可满足。",
+          "AI_FAQ_ANSWER_5": "导入订阅后，在客户端内选择节点并连接。若节点未出现，可先在客户端内更新订阅，确认套餐仍在有效期内。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "KSCloud 各套餐分别支持几台设备？",
+          "AI_FAQ_QUESTION_2": "每月流量用完了怎么办？",
+          "AI_FAQ_QUESTION_3": "按月付还是按年付更合适？",
+          "AI_FAQ_QUESTION_4": "什么情况下需要选择旗舰版？",
+          "AI_FAQ_QUESTION_5": "订阅导入后如何选择线路？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量和订阅周期三个角度快速定位。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备，旗舰版 300GB、5 台，团队版 1000GB、20 台，按在线设备数量匹配档位。",
+          "AI_FEATURE_TITLE_1": "按设备选档位",
+          "AI_FEATURE_TEXT_2": "全档支持按月与按年付费，年付方案在总价上更低，例如团队版年付 ¥850/年。",
+          "AI_FEATURE_TITLE_2": "订阅周期灵活",
+          "AI_FEATURE_TEXT_3": "旗舰版提供 IPLC 专线，团队版提供 VIP 高带宽节点与定制路由，按使用场景区分。",
+          "AI_FEATURE_TITLE_3": "线路按需匹配",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅导入，按三步顺序处理即可。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_HERO_INTRO": "KSCloud 提供基础版、旗舰版与团队版三档海外加速订阅，覆盖 3 到 20 台设备在线，流量从每月 100GB 到 1000GB，支持按月或按年付费，适合个人、游戏玩家与团队协作场景。",
+          "AI_HERO_SUBTITLE": "按设备与流量选定订阅档位",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 到 20 台设备",
+          "AI_HIGHLIGHT_2": "月付年付可选，年付更省",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 专线",
+          "AI_PLANS_INTRO": "基础版每月 100GB 支持 3 台设备，旗舰版 300GB 支持 5 台设备并含 IPLC 专线，团队版 1000GB 支持 20 台设备。按设备数量与流量需求对应档位。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先确认需要同时在线的设备数量与每月流量，基础版适合 3 台以内轻量使用，旗舰版适合 5 台以内的游戏与流媒体，团队版面向 20 台以内多人共享。",
+          "AI_STEP_TITLE_1": "确定使用需求",
+          "AI_STEP_TEXT_2": "选定档位后核对计费周期，月付适合短期体验，年付在总价上更低，如基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TEXT_3": "依照所使用客户端的说明导入订阅地址，保存后选择节点连接，遇到节点未更新时在客户端内手动刷新订阅。",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "KSCloud 订阅选择"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "pn1m2i.cn",
+    "host": "pn1m2i.cn"
+  },
+  "file_hashes": {
+    "index.html": "f070fd92449addcfc7e22537bfd7e2c3b52d4978537bb4be19609658db8a5bfc",
+    "sitemap.xml": "17febc84abc314eb704a8ee84361aab2695ead33d76bf58a84e7f7fa0e598887",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "5d12d8c22560fea55b1e684ed1c4c2a4815f25ebb5197c62a0fa4499ef21f1db",
+    "robots.txt": "a11860947e45cfa76b35bf643edf6c21396b8cc2b97390dfaf491ba6e4447319",
+    "ffb6e0c6001047788e608a1312c97a0d.txt": "ec074309e00c683b7a7b1bdadf2b7ea5725066966876dcae956884c9cbec3acd"
+  },
+  "revision": "af24b37cb8512a8d7d8fae34f986f1c806debd70accb5a65944ae7fae25d00fc"
+}
